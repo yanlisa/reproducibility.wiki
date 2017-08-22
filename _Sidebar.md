@@ -1,6 +1,6 @@
 Overview
 * [[ Reproducing Network Research ]]
-* [[ Suggested project timeline | suggested-timeline ]]
+* [[ Suggested project timeline | Example-Project-Timeline ]]
 ---
 * [[ Proposal Guidelines | proposal ]]
 * [[ Intermediate Report Guidelines | intermediate-report ]]
