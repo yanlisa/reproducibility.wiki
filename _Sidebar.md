@@ -1,12 +1,13 @@
+Overview
 * [[Reproducing Network Research]]
+* [[Intermediate Report Guidelines]]
+* [[Final Report Guidelines]]
 ---
-For instructors
-* [[Creating a project blog]]
-* [[Giving students resources]]
+* [[Creating a project blog | how-to-blog ]]
+* [[Giving students resources | additional-resources ]]
 ---
-For students
-* [[List of suggested papers]]
-* [[Past student projects]]
+* [[List of suggested papers | list-of-papers ]]
+* [[Past student projects | blog-websites ]]
 ---
-* [[Setting up Amazon EC2]]
-* [[Setting up Google Cloud]]
+* [[Setting up Amazon EC2 | amazon-ec2 ]]
+* [[Setting up Google Cloud | google-cloud ]]
