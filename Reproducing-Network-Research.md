@@ -6,4 +6,4 @@ This document gives a suggested format for a graduate networking class project o
 * [Read the story](#publication)
 * [License](#license)
 
-Feel free to make improvements, suggestions, and edits.
+Feel free to make improvements, suggestions, and edits to this page as you try out this project in your own classroom.
