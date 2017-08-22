@@ -5,5 +5,5 @@ Stanford runs on a ten-week quarter system, and this project is assigned in the 
 * Saturday, June 3 2017, 5pm [Apply for optional presentations](presentation)
 * Saturday, June 3 2017, 5pm: [Final report and code repo](final-report)
 * Monday, June 5 2017, 12pm: Announce accepted student presentations.
-* Wednesday, June 7 2017, in-class: [Student presentations](presentation)
+* Wednesday, June 7 2017, last day of class: [Selected student presentations](presentation)
 * Saturday, June 10 2017, 5pm: [Peer validation](peer-validation). No late extensions permitted.
