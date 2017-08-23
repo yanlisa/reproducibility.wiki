@@ -15,3 +15,4 @@ Stanford runs on a ten-week quarter system, and this project is assigned in the 
     * Weighted equally: paper summary, figure selection, progress so far, future plan
 * (25%) Final report
 * (50%) Quality of results, Reproducibility of results
+    * Peer reproduction is part of this grade.
