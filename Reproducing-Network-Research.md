@@ -6,7 +6,7 @@ This document gives a suggested format for a graduate networking class project o
 
 * [Why this project?](#why)
 * [Read the full story](#publication)
-* Read the [assignment page](Project-Overview)
+* [Read the assignment page](Project-Overview)
 * [License](#license)
 
 Feel free to make improvements, suggestions, and edits to this wiki page as you try out this project in your own classroom.
@@ -26,6 +26,9 @@ Read the full story
 ----------------
 You can read more about our experiences in our [CCR paper](https://ccronline.sigcomm.org/2017/learning-networking-by-reproducing-research-results/), which was awarded Best of CCR at SIGCOMM 2017.
 
+Read the assignment page
+----------------
+To get started, go to the [assignment page][Project-Overview] or click on any link in the sidebar.
 
 <a name=license></a>
 License
