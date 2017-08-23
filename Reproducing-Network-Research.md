@@ -28,7 +28,7 @@ You can read more about our experiences in our [CCR paper](https://ccronline.sig
 
 Read the assignment page
 ----------------
-To get started, go to the [assignment page][Project-Overview] or click on any link in the sidebar.
+To get started, go to the [assignment page](Project-Overview) or click on any link in the sidebar.
 
 <a name=license></a>
 License
