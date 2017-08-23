@@ -9,6 +9,7 @@ The Stanford graduate networking class, CS 244, uses [Wordpress](https://wordpre
 ## Guidelines for instructors
 * Before students begin their final blog post on Wordpress, they must sign up with Wordpress and receive a Wordpress ID.
 * After getting student Wordpress IDs, invite them as *authors* on your Wordpress. The admin menu is shown below.
+
 ![](http://i.imgur.com/wdRGVLE.png)
 
 * Do *not* add the students as admins! Only the TA staff should have admin access.
