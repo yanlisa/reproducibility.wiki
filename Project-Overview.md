@@ -28,7 +28,7 @@ An example project would be PA1, [Bufferbloat](https://web.stanford.edu/class/ar
 
 You have a lot of flexibility for this assignment. You can choose the paper to start from along with the results you will reproduce.
 
-* Be wise and mindful of your (other) deadlines and other commitments before you decide your deliverable. *
+**Be wise and mindful of your (other) deadlines and other commitments before you decide your deliverable.**
 
 <a name=mentoring></a>
 # Regular Meetings and Mentoring
