@@ -1,6 +1,6 @@
 # Proposal Guidelines
 * Write up to one page describing a paper, the main result you’d like to see (a figure from the paper or a made-up graph), plus a brief description of what you plan to implement to get the result.
-* Do this twice, for up to a total of two pages, for your primary and secondary choices - we don’t want to have 10 of the same project.  This will not set your final project in stone - the TAs know that not everything will work out according to plan - but it should set a rough expectation for the scope of your project.
+* **Do this twice,** for up to a total of two pages, for your primary and secondary choices - we don’t want to have 10 of the same project.  This will not set your final project in stone - the TAs know that not everything will work out according to plan - but it should set a rough expectation for the scope of your project.
 * Save the proposal as a pdf, as proposal-username1-username2.pdf.
 
 ## Project selection
