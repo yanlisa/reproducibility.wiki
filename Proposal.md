@@ -55,4 +55,4 @@ You will also have a chance to present your work to your peers through a set of 
 Please look at our [grading guidelines](grading) for a guide to how this assignment will be graded.
 
 ## Deadlines
-Please look at [Example project timeline](example-project-timeline) for a comprehensive list of deadlines for this assignment.
+Please look at [this example page](example-project-timeline) for a comprehensive list of deadlines for this assignment.
