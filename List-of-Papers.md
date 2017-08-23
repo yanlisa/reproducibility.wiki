@@ -23,12 +23,44 @@ Instructors: Please feel free to add to this list, as it needs constant updating
 
 <a name="routing"></a>
 ## Routing
+### COPE: Traffic engineering
+* Paper (Sigcomm 2006):  
+   * <http://conferences.sigcomm.org/sigcomm/2006/discussion/showpaper.php?paper_id=9>
+   * <www.cs.utexas.edu/~yzhang/talks/cope-sigc06.pdf>
+
+### Load Balancing
+
+### Hedera
+* Paper: [Hedera: Dynamic Flow Scheduling for Data Center Networks](https://www.usenix.org/legacy/event/nsdi10/tech/full_papers/al-fares.pdf) (NSDI 2010)
+* Idea: a centralized scheduler can reduce or even remove the effect of elephant-flow collisions in a datacenter with a Fat Tree topology.
+* Projects:
+    * Replicate aggregate bandwidth results for ECMP
+    * Replicate Hedera global first-fit and simulated annealing results
+    * Show how the scheduler frequency affects the performance
 
 <a name="application"></a>
 ## Application Performance
+### BitTorrent
+* Paper: [Do incentives build robustness in BitTorrent?](http://www.michaelpiatek.com//papers/BitTyrant.pdf) (NSDI 2007)
+
+### Streaming video performance (Netflix)
+* Paper: [Confused, Timid and Unstable: Picking the right video rate is hard](http://yuba.stanford.edu/~huangty/imc012-huang.pdf) (IMC 2012)
+
+### Streaming video performance (Control theoretic)
+* Paper: [A Control-Theoretic Approach for Dynamic Adaptive Video Streaming over HTTP](http://conferences.sigcomm.org/sigcomm/2015/pdf/papers/p325.pdf) (SIGCOMM 2015)
+
+<a name="middleboxes"></a>
+## Middleboxes
+### Rollback recovery
+* Paper: [Rollback-Recovery for Middleboxes](http://conferences.sigcomm.org/sigcomm/2015/pdf/papers/p227.pdf) (SIGCOMM 2015)
 
 <a name="management"></a>
 ## Network Management
+### Consistent Network Updates
+* Paper: [Abstractions for Network Update](http://www.cs.cornell.edu/~jnfoster/papers/frenetic-consistent-updates.pdf) (SIGCOMM 2012)
+* Project:
+    * Demonstrate how consistent updates transition the network safely between an initial and final configuration.
+    * Evaluate overhead and compare with their results.
 
 <a name="topology"></a>
 ## Topologies / Architectures
@@ -53,10 +85,9 @@ Instructors: Please feel free to add to this list, as it needs constant updating
 * Papers:
    * VL2: [VL2: A Scalable and Flexible Data Center Network](https://www.microsoft.com/en-us/research/publication/vl2-a-scalable-and-flexible-data-center-network/?from=http%3A%2F%2Fresearch.microsoft.com%2Fpubs%2F80693%2Fvl2-sigcomm09-final.pdf)
    * Portland: [PortLand: A Scalable Fault-Tolerant Layer 2 Data Center Network Fabric](http://www.sigcomm.org/sites/default/files/ccr/papers/2009/October/1594977-1592575.pdf)
-### 
-Poincare
 
-Paper: Poincare: a Hyperbolic Data Center Architecture (ICDCS 2012)
+### Poincare
+* Paper: [Poincare: a Hyperbolic Data Center Architecture](http://ieeexplore.ieee.org/document/6258127/) (ICDCS 2012)
 
 <a name="wireless"></a>
 ## Wireless
