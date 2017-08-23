@@ -22,4 +22,4 @@ Please submit this through the assignment submission portal.
 ## Grading
 The TAs will work to read your reports as soon as possible, and send you feedback about what you can improve on for the final report. You can discuss your intermediate report during the weekly TA meeting so that you can readjust your timeline based on your progress.
 
-Please refer to the [grading guidelines](grading) for a detailed breakdown of the intermediate report grading scheme.
+Please refer to the [grading guidelines](Deadlines-and-Grading) for a detailed breakdown of the intermediate report grading scheme.
