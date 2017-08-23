@@ -1,4 +1,4 @@
-Peer Validation Component
+# Peer Validation Guidelines
 
 The final task for the project is to evaluate a peer project. You can find the team that you have been assigned to evaluate here.
 
