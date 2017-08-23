@@ -63,6 +63,4 @@ We will have a select number of project presentations in-class. Please see [this
 
 <a name=grading></a>
 ## Grading
-
-## Grading
 Please refer to the [grading guidelines](Deadlines-and-Grading) for a detailed breakdown of the final report grading scheme.
