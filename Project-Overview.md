@@ -52,8 +52,5 @@ We will weight your grade more towards the thoroughness of your efforts, which i
 ## Presentations (optional)
 You will also have a chance to present your work to your peers through a set of optional presentations held on the last day of class. Please see the [Student presentation guidelines](presentation) for details.
 
-## Grading
-Please look at our [grading guidelines](grading) for a guide to how this assignment will be graded.
-
-## Deadlines
-Please look at [this example page](example-project-timeline) for a comprehensive list of deadlines for this assignment.
+## Deadlines and Grading
+Please see the [Deadlines and Grading page](Deadlines-and-Grading) for a comprehensive list of your deliverables and a guide to how this assignment will be graded.
