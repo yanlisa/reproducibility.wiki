@@ -1,7 +1,7 @@
 Overview
 * [[ Reproducing Network Research ]]
 * [[ Project Overview | Project-Overview ]]
-* [[ Example Project Deadlines | Example-Project-Timeline ]]
+* [[ Example Grading and Deadlines | Example-Timeline-Grading ]]
 ---
 Guidelines
 * [[ Project Proposal | proposal ]]
@@ -18,4 +18,3 @@ For instructors
 * [[ Giving students resources | additional-resources ]]
 * [[ Setting up Amazon EC2 | amazon-ec2 ]]
 * [[ Setting up Google Cloud | google-cloud ]]
-* [[ Grading guidelines | grading ]]
