@@ -13,9 +13,11 @@
   * Team member 1: username, full name, and blog (Wordpress) user ID
   * Team member 2: username, full name, and blog (Wordpress) user ID
 
-## Project notification
+## Starting your project
 * Within two days, the TAs will assign a project to you. We will try our best to assign you a unique project, but there may be some overlap between different groups.
 
 * You must set up a weekly meeting with one of the TAs so that we can keep track of your progress. This way the TAs can also help you succeed on this assignment.
 
 * As soon as you receive your project assignment, contact the original authors; you can cc the instructors if you like. Opening up this connection may help you get additional code, dataset details, etc., that are not readily accessible from the paper.
+
+* Start ASAP!!!
