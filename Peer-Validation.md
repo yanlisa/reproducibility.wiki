@@ -19,4 +19,4 @@ Feel free to write some additional feedback in addition to the reproducibility s
  
 **Note:** Some of the projects may take a few hours to run. Please take an early look at the report you are assigned to; don't start on the day the peer validation is due.
 
-Please complete this peer validation task by the [deadline](Example-Project-Timeline). *This is a hard deadline with no extensions.*
+Please complete this peer validation task by the [deadline](Deadlines-and-Grading). *This is a hard deadline with no extensions.*
