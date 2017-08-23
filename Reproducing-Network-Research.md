@@ -7,6 +7,7 @@ This document gives a suggested format for a graduate networking class project o
 * [Why this project?](#why)
 * [Read the full story](#publication)
 * [Read the assignment page](Project-Overview)
+* [Read student projects](#projects)
 * [License](#license)
 
 Feel free to make improvements, suggestions, and edits to this wiki page as you try out this project in your own classroom.
@@ -29,6 +30,12 @@ You can read more about our experiences in our [CCR paper](https://ccronline.sig
 Read the assignment page
 ----------------
 To get started, go to the [assignment page](Project-Overview) or click on any link in the sidebar.
+
+<a name=projects></a>
+Read student projects
+----------------
+The projects for Stanford's CS 244: Advanced Topics in Networking is located on the course blog:
+ <https://reproducingnetworkresearch.wordpress.com/>. You can see other blogs [here](blog-websites).
 
 <a name=license></a>
 License
