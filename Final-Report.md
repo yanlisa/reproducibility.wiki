@@ -6,13 +6,13 @@
 * [Optional presentations](#presentations)
 
 <a name=outline></a>
-# Outline and reminders
+## Outline and reminders
 * Save your final reports as **draft** posts on the blog and email the TAs by the final report deadline.
 * Sign up for optional presentations during the last class by the presentation sign-up deadline.
 * Register team and WordPress IDs: Those of you who have not still submitted the team form, please submit it as soon as possible, so that we can send you an invite for posting the final report on the blog post. If you did not receive an author invite, please contact us.
  
 <a name=guidelines></a>
-# Blog Post
+## Blog Post
  
 They need to be written up as blog posts on <http://reproducingnetworkresearch.wordpress.com/>. The report format should be similar to the one below. All registered teams should have received "Author" invitations. If your team has not received an invite, please send us a private Piazza post.
  
@@ -56,5 +56,5 @@ Note 2: The experiment shouldn't be much harder to run than run.sh as in PA1/PA2
 11. (Optional) Any feedback on Mininet/Mahimahi/Google cloud hurdles or any other third-party code you used, or any other suggestions/rants?
 
 <a name=presentations></a>
-# Presentations
+## Presentations
 We will have a select number of student presentations in-class. Please see [this page](presentation) for more information, and remember to sign up your team before the deadline.
