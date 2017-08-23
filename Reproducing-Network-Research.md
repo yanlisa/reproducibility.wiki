@@ -1,5 +1,7 @@
 by Lisa Yan and Nick McKeown
 
+With help from Sachin Katti, Keith Winstein, Brandon Heller, and Nikhil Handigol
+
 This document gives a suggested format for a graduate networking class project on reproducing network research. More resources are available on the sidebar.
 
 * [Why this project?](#why)
