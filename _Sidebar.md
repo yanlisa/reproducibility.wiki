@@ -1,7 +1,7 @@
 Overview
 * [[ Reproducing Network Research ]]
 * [[ Project Overview | Project-Overview ]]
-* [[ Example Project deadlines | Example-Project-Timeline ]]
+* [[ Example Project Deadlines | Example-Project-Timeline ]]
 ---
 * [[ Proposal Guidelines | proposal ]]
 * [[ Intermediate Report Guidelines | intermediate-report ]]
