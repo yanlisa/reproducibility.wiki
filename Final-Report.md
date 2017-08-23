@@ -4,6 +4,7 @@
 * [Blog Post](#guidelines)
     * [Suggested Structure](#structure)
 * [Optional presentations](#presentations)
+* [Grading](#grading)
 
 <a name=outline></a>
 ## Outline and reminders
@@ -58,4 +59,10 @@ Note 2: The experiment shouldn't be much harder to run than run.sh as in PA1/PA2
 
 <a name=presentations></a>
 ## Presentations
-We will have a select number of student presentations in-class. Please see [this page](presentation) for more information, and remember to sign up your team before the deadline.
+We will have a select number of project presentations in-class. Please see [this page](presentation) for more information, and remember to sign up your team before the deadline. Presenting in-class can only improve your final report grade; it cannot hurt it.
+
+<a name=grading></a>
+## Grading
+
+## Grading
+Please refer to the [grading guidelines](Deadlines-and-Grading) for a detailed breakdown of the final report grading scheme.
