@@ -41,4 +41,4 @@ You have a few options:
 We use spreadsheets to communicate time/assignment information to students. For example, each project group is assigned to one TA as the main point of contact.
 * **Project assignment**: a read-only sheet listing team members to paper name, as well as the assigned TA.
 * **Weekly TA meetings**: Teams can sign up on a spreadsheet of availability for their assigned TA. This can be done via Google Sheets, when2meet, or Doodle.
-* **Peer validation assignment**: a read-only sheet listing the group evaluating, the group evaluated, and the blog post link/title of the group being evaluated. This should be released ASAP after the final reports are due (or even assigned before they are due).
+* **Peer validation assignment**: a read-only sheet listing the group evaluating, the group being evaluated, and the blog post link/title of the group being evaluated. This should be released ASAP after the final reports are due (or even assigned before they are due).
