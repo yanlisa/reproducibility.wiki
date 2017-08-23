@@ -7,7 +7,7 @@ Overview
 * [[ Intermediate Report Guidelines | intermediate-report ]]
 * [[ Final Report Guidelines | final-report ]]
 * [[ Peer Validation Guidelines | peer-validation ]]
-* [[ Student Presentation Guidelines | presentation ]]
+* [[ Presentation Guidelines | presentation ]]
 ---
 * [[ List of suggested papers | list-of-papers ]]
 * [[ Past student projects | blog-websites ]]
