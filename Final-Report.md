@@ -15,7 +15,7 @@
 <a name=guidelines></a>
 ## Blog Post
  
-They need to be written up as blog posts on <http://reproducingnetworkresearch.wordpress.com/>. The report format should be similar to the one below. All registered teams should have received "Author" invitations. If your team has not received an invite, please send us a private Piazza post.
+They need to be written up as blog posts on [the course blog](blog-websites). The report format should be similar to the one below. All registered teams should have received "Author" invitations. If your team has not received an invite, please send us a private Piazza post.
  
 The role you will have on the blog is that of an "Author" which also allows you to publish your post. However, please do not publish your post yourself. Instead, let the TAs know via email when your post draft is final. We will publish them when all posts have been finalized.
 
