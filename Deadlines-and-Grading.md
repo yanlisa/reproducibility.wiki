@@ -11,7 +11,7 @@ Stanford runs on a ten-week quarter system, and this project is assigned in the 
 * Saturday, June 10 2017, 5pm: [Peer validation](peer-validation). No late extensions permitted.
 
 # Grading
-* 25%: Intermediate report
+* (25%) Intermediate report
     * Weighted equally: paper summary, figure selection, progress so far, future plan
-* 25%: Final report
-* 50%: Quality of results, Reproducibility of results
+* (25%) Final report
+* (50%) Quality of results, Reproducibility of results
