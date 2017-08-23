@@ -4,6 +4,8 @@ Broadly speaking, our starting list contains congestion control algorithms, tran
 
 Projects marked “?” or papers without any project ideas are open to any set of graphs or tables.
 
+We also encourage you to look at recent papers from SIGCOMM and NSDI.
+
 Instructors: Please feel free to add to this list, as it needs constant updating.
 
 * [Transport Protocols / Congestion Control](#congestion-and-transport)
