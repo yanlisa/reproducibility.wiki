@@ -1,6 +1,5 @@
 The Stanford graduate networking class, CS 244, uses [Wordpress](https://wordpress.com/) to manage student posts:
-
-<https://reproducingnetworkresearch.wordpress.com/>
+ <https://reproducingnetworkresearch.wordpress.com/>
 
 * [Guidelines for instructors](#instructors)
 * [Guidelines for students](#students)
