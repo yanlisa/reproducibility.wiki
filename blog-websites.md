@@ -1,7 +1,7 @@
 # Past student projects
 
 ## Stanford University
-The projects for Stanford's CS 244: Advanced Topics in Networking is located on the course blog:
+Stanford's [CS 244: Advanced Topics in Networking](http://web.stanford.edu/class/cs244/) reproducibility blog:
 
 <https://reproducingnetworkresearch.wordpress.com/>
 
