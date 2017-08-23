@@ -17,6 +17,60 @@ Instructors: Please feel free to add to this list, as it needs constant updating
 
 <a name="congestion-and-transport"></a>
 ## Transport Protocols / Congestion Control
+### CoDeL
+* Website/paper: [Controlling Queue Delay](http://queue.acm.org/detail.cfm?id=2209336)
+* Projects / tests: <http://www.bufferbloat.net/projects/codel/wiki/RRUL_test_suite>
+
+### DCTCP
+* Paper: <http://www.stanford.edu/~alizade/Site/DCTCP_files/dctcp-final.pdf> (SIGCOMM 2010)
+* Idea: DCTCP is a TCP-like protocol for data center networks. DCTCP leverages Explicit Congestion Notification (ECN) in the network to provide multi-bit feedback to the end hosts. With commodity, shallow buffered switches, DCTCP delivers the same or better throughput than TCP, while using 90% less buffer space.
+* Projects:
+    * Replicate Figure 8: Incast in a data center yields high service delay variation due to timeouts.  Does jittering yield the 
+    * Same reduction in 99th percentile and a similar increase in median?
+    * Replicate Figure 12: Queue size variation as a function of # flows.
+    * Eqn 13, Section 3.4: K > (C  * RTT) / 7.  Validate experimentally.  How sensitive is this parameter?
+    * Replicate Fig 15: TCP-RED vs DCTCP
+    * Replicate Fig 16: Convergence test
+
+### HULL (High-bandwidth Ultra-Low Latency)
+* Paper: [Less Is More: Trading a Little Bandwidth for Ultra-Low Latency in the Data Center](https://www.usenix.org/conference/nsdi12/technical-sessions/presentation/alizadeh) (NSDI 2012)
+* Main Idea: drop the latency in a data center network to near zero by using Phantom Queues to deliver congestion signals before real congestion occurs.
+* Projects:
+    * Replicate Fig 12/13: comparing Hull to other methods.
+
+### Oktopus
+* Paper: [Towards Predictable Datacenter Networks] (http://conferences.sigcomm.org/sigcomm/2011/papers/sigcomm/p242.pdf) (SIGCOMM 2011)
+* Idea: A virtual network abstraction provide data center network tenants with more predictable performance.
+* Project: ?
+
+### pFabric
+* Papers: [pFabric: Minimal congestion control for datacenters](http://www.stanford.edu/~skatti/pubs/hotnets12-pfabric.pdf) (Hotnets 2012)
+* Idea: replace FIFO queues by priority queues, encode priorities within packets to achieve better performance for short flows.
+
+### RCP: Rate Control Protocol
+* Website: <http://yuba.stanford.edu/rcp/>
+* Flow Completion Time paper:  <http://yuba.stanford.edu/rcp/flowCompTime-dukkipati.pdf>
+* Projects: show FCT for different WAN topologies (high RTT) and flows with multiple bottleneck links.
+
+### Sprout/Mosh
+* Papers:
+   * Mosh: the mobile shell: <http://mosh.mit.edu/mosh-paper.pdf> (Usenix ATC), <http://mosh.mit.edu/>
+   * Sprout: <http://nms.csail.mit.edu/papers/index.php?detail=220> (NSDI 2013)
+
+### TIMELY
+* Paper: [TIMELY: RTT-based Congestion Control for the Datacenter](http://conferences.sigcomm.org/sigcomm/2015/pdf/papers/p537.pdf) (SIGCOMM 2015)
+* Projects:
+   * Figure emulation
+   * Compare the performances of TIMELY and when the switch gives you exact occupancy information
+
+### Verus: Congestion control for cellular networks
+* Paper: [Adaptive Congestion Control for Unpredictable Cellular Networks](https://www.google.com/url?q=http://conferences.sigcomm.org/sigcomm/2015/pdf/papers/p509.pdf&sa=D&ust=1503461897288000&usg=AFQjCNEG0ouXpKG6oELfjd04s0YdwDRgyg) (SIGCOMM 2015)
+
+### XCP (eXplicit Congestion control Protocol)
+* Paper: <http://conferences.sigcomm.org/sigcomm/2002/papers/xcp.pdf/> (SIGCOMM 2002)
+* Website (w/ code and mailing list): <http://www.isi.edu/isi-xcp/>
+* Idea: as the per-flow product of bandwidth and latency increases, TCP becomes inefficient and prone to instability. XCP generalizes the Explicit Congestion Notification proposal (ECN). XCP has a number of nice properties such as fair bandwidth allocation, high utilization, small standing queue size, and near-zero packet drops, with both steady and highly varying traffic.
+* Project: ?
 
 <a name="tcp"></a>
 ## TCP
