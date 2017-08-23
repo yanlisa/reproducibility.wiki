@@ -18,3 +18,4 @@ For instructors
 * [[ Giving students resources | additional-resources ]]
 * [[ Setting up Amazon EC2 | amazon-ec2 ]]
 * [[ Setting up Google Cloud | google-cloud ]]
+* [[ Suggested emulators | emulators ]]
