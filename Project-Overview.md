@@ -49,6 +49,7 @@ Main components of this project:
 
 We will weight your grade more towards the thoroughness of your efforts, which is more important than the success of your final outcome.
 
+## Presentations (optional)
 You will also have a chance to present your work to your peers through a set of optional presentations held on the last day of class. Please see the [Student presentation guidelines](presentation) for details.
 
 ## Grading
