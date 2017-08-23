@@ -1,7 +1,7 @@
 Overview
 * [[ Reproducing Network Research ]]
 * [[ Project Overview | Project-Overview ]]
-* [[ Example Grading and Deadlines | Example-Timeline-Grading ]]
+* [[ Example Deadlines and Grading | Deadlines-and-Grading ]]
 ---
 Guidelines
 * [[ Project Proposal | proposal ]]
