@@ -3,6 +3,7 @@ Overview
 * [[ Suggested project timeline | Example-Project-Timeline ]]
 * [[ Project Overview | Project-Overview ]]
 ---
+* [[ Proposal Guidelines | proposal ]]
 * [[ Intermediate Report Guidelines | intermediate-report ]]
 * [[ Final Report Guidelines | final-report ]]
 * [[ Peer Validation Guidelines | peer-validation ]]
