@@ -20,13 +20,69 @@ Instructors: Please feel free to add to this list, as it needs constant updating
 
 <a name="tcp"></a>
 ## TCP
+### ASAP: A Low Latency Transport Layer
+* Paper: [ASAP: A Low-Latency Transport Layer](http://conferences.sigcomm.org/co-next/2011/papers/1569469081.pdf) (CoNEXT 2011)
+* Idea: for interactive network applications like browsers, RTTs for short connections cause slowdowns; ASAP removes between 1 and 2 of the RTTs.
+* Projects: replicate Figure 3, overall download time for different algorithms
+
+### TCP Fast Open
+* Paper: [TCP Fast Open](https://research.google.com/pubs/pub37517.html) (CoNEXT 2011)
+* Main Idea: by enabling data exchange during the initial handshake of TCP, an RTT can be avoided, reducing flow completion time.
+* Projects: replicate Table 1 which looks at improvements in flow completion time for varying RTTs with and without TCP FO.
+
+### MPTCP: Multi-path TCP
+* Papers:
+    * [Improving Datacenter Performance and Robustness with Multipath TCP](http://conferences.sigcomm.org/sigcomm/2011/papers/sigcomm/p266.pdf) (SIGCOMM 2011)
+    * [How Hard Can It Be? Designing and Implementing a Deployable Multipath TCP](https://www.usenix.org/conference/nsdi12/technical-sessions/presentation/raiciu) (NSDI 2012)
+    * [Design, implementation and evaluation of congestion control for multipath TCP](http://static.usenix.org/event/nsdi11/tech/full_papers/Wischik.pdf) (NSDI 2011)
+    * [Linux MPTCP Web site](http://multipath-tcp.org/)
+* Idea: by intelligently splitting the packets of a single TCP flow among multiple smaller subflows, data center applications can see more bandwidth and mobile clients can combine different interfaces types and reduce handover disruption.
+* Projects:
+    * Replicate receiver buffer size sensitivity results (throughput as a function of buffering, as in Figure 4, 5, 6 NSDI)
+    * Expand buffer sizing results to handle a more realistic wireless case with jitter and/or drops (Fig 7 NSDI)
+    * Replicate out-of-out buffering optimizations (Fig 8 NSDI)
+    * Wireless handoffs using MPTCP.
+
+### Increasing the TCP Initial Congestion Window
+* Paper: [An Argument for Increasing TCP’s Initial Congestion Windows](https://static.googleusercontent.com/media/research.google.com/en//pubs/archive/36640.pdf) (ACM CCR)
+* Idea: many TCP connections go to small web page content that could fit in the initial TCP congestion window; increasing this window can reduce page load times.
+* Projects: replicate graphs like those in Figure 5, 6, and 7 using emulated end hosts.
+
+### Proportional rate reduction for TCP
+* Paper: [Proportional Rate Reduction for TCP](http://dl.acm.org/citation.cfm?id=2068832&bnc=1) (IMC 2011)
+* Idea: with higher loss rates, TCP doesn’t do so well and it slows down web downloads; the paper presents a way to fix this.
+* Projects: ?
+
+### Fun stuff with TCP
+* TCP Congestion Control with a Misbehaving Receiver
+   * Paper (CCR 1999): <http://cseweb.ucsd.edu/~savage/papers/CCR99.pdf>
+   * Idea: There are simple attacks that allow a misbehaving receiver to drive a standard TCP sender arbitrarily fast, 
+without losing end-to-end reliability. It is possible to modify TCP to eliminate this undesir- able behavior entirely.
+   * Projects: replicate Figures 4, 5, 6: demonstrate the 3 TCP attacks
+* Low-Rate TCP-Targeted Denial of Service Attacks
+   * Paper (SIGCOMM 2003): <http://oriolrius.cat/article_fitxers/326/pdf/p75-kuzmanovic.pdf>
+* Misbehaving TCP Receivers Can Cause Internet-Wide Congestion Collapse
+   * Paper (CCS 2005): <http://www.cs.umd.edu/~capveg/optack/optack-ccs05.pdf>
+   * Idea: opt-ack as a means to perform DoS attack.
+   * Project: ?
+
+### TCP pacing
+* Paper: [Understanding the Performance of TCP Pacing](https://homes.cs.washington.edu/~tom/pubs/pacing.pdf) (INFOCOM 2000)
+* Idea: evenly spacing packets sent into the network can improve fairness throughput, and drop rates, but increases synchronized losses and delays congestion signals.
+* Project: ?
+
+### TCP Pacing + Appenzeller’s Buffer Sizing Result
+* Papers:
+   * [Sizing Router Buffers](http://yuba.stanford.edu/~nickm/papers/sigcomm2004.pdf) (SIGCOMM 2004)
+   * [Understanding the Performance of TCP Pacing](https://homes.cs.washington.edu/~tom/pubs/pacing.pdf) (INFOCOM 2000)
+* Idea: TCP pacing (see above) potentially reduces the need for buffering.  So does the buffer sizing result from PA2.  What happens when you combine these together?  Can we get away with even fewer buffers?
 
 <a name="routing"></a>
 ## Routing
 ### COPE: Traffic engineering
 * Paper (Sigcomm 2006):  
    * <http://conferences.sigcomm.org/sigcomm/2006/discussion/showpaper.php?paper_id=9>
-   * <www.cs.utexas.edu/~yzhang/talks/cope-sigc06.pdf>
+   * <http://www.cs.utexas.edu/~yzhang/talks/cope-sigc06.pdf>
 
 ### Load Balancing
 
