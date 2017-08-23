@@ -6,7 +6,7 @@ This document gives a suggested format for a graduate networking class project o
 
 * [Why this project?](#why)
 * [Read the full story](#publication)
-* Read the assignment [here](Project-Overview)
+* Read the [assignment page](Project-Overview)
 * [License](#license)
 
 Feel free to make improvements, suggestions, and edits to this wiki page as you try out this project in your own classroom.
