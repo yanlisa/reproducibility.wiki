@@ -43,9 +43,10 @@ These points are recommended guidelines for your final report. You need not stic
 Conceptual challenges/gaps in available information and their resolution (assumptions, clarifications from authors etc.)
 Implementation challenges due to setup, code availability, change of environment since the original publication, parts that took the most time to get working etc., and their resolution.
  
-8.a Critique: Critique on the main thesis that you decided to explore - does the thesis hold well, has it become outdated, or does it depend on specific assumptions not elucidated in the original paper?
+8. 
+    a.  Critique: Critique on the main thesis that you decided to explore - does the thesis hold well, has it become outdated, or does it depend on specific assumptions not elucidated in the original paper?
 
-8.b Extensions: Any exploration outside the results in the paper?
+    b.  Extensions: Any exploration outside the results in the paper?
 
 9. Platform: Choice of your platform - why that particular choice, and how reproducible is the entire setup, what parameters of the setup you think will affect the reproducibility the most?
 
