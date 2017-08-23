@@ -3,11 +3,12 @@ Overview
 * [[ Project Overview | Project-Overview ]]
 * [[ Example Project Deadlines | Example-Project-Timeline ]]
 ---
-* [[ Proposal Guidelines | proposal ]]
-* [[ Intermediate Report Guidelines | intermediate-report ]]
-* [[ Final Report Guidelines | final-report ]]
-* [[ Peer Validation Guidelines | peer-validation ]]
-* [[ Presentation Guidelines | presentation ]]
+Guidelines
+* [[ Project Proposal | proposal ]]
+* [[ Intermediate Report | intermediate-report ]]
+* [[ Final Report | final-report ]]
+* [[ Peer Validation | peer-validation ]]
+* [[ Presentations | presentation ]]
 ---
 * [[ List of suggested papers | list-of-papers ]]
 * [[ Past student projects | blog-websites ]]
