@@ -1,6 +1,6 @@
 by Lisa Yan and Nick McKeown
 
-With help from Sachin Katti, Keith Winstein, Brandon Heller, and Nikhil Handigol
+With help from Sachin Katti, Keith Winstein, Nikhil Handigol, Brandon Heller, and Bob Lantz
 
 Welcome to the Network Reproducibility wiki!
 
